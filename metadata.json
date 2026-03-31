@@ -1,0 +1,5 @@
+{
+  "name": "DomainSleuth",
+  "description": "Active Directory Attack Path & Misconfiguration Analyzer. Analyze SharpHound data to identify privilege escalation paths and security risks.",
+  "requestFramePermissions": []
+}
